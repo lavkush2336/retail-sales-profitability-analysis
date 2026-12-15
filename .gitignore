@@ -1,0 +1,19 @@
+# Dataset files
+data/
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python environments and cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated query output
+analysis_results.txt
+
+# Excel temporary/lock files
+~$*
